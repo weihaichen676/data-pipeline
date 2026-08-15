@@ -1,0 +1,26 @@
+# Pipeline Configuration for Pass/Fail Check Engine
+
+# Input data directory or file mapping
+data_sources:
+  SP500: "data/SP500.csv"
+  DJCA: "data/DJCA.csv"
+  DJTA: "data/DJTA.csv"
+  DJUA: "data/DJUA.csv"
+
+# Output destination
+output:
+  file_path: "output/results.csv"
+
+# Rule definitions, toggle switches, and default thresholds (percentages)
+checks:
+  day_over_day:
+    enabled: true
+    default_threshold_pct: 1.0
+    # Per-ticker custom thresholds (overrides default_threshold_pct)
+    ticker_overrides:
+      SP500: 1.5
+
+  week_over_week:
+    enabled: true
+    default_threshold_pct: 5.0
+    ticker_overrides: {}
