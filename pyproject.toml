@@ -1,11 +1,17 @@
 [project]
 name = "data-pipeline"
 version = "0.1.0"
-description = "Add your description here"
+description = "Market index pass/fail check data pipeline"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "pyyaml>=6.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0",
 ]
 
 [project.scripts]
@@ -14,3 +20,4 @@ data-pipeline = "data_pipeline:main"
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
+

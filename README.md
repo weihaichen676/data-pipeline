@@ -18,6 +18,16 @@ uv run data-pipeline
 
 Outputs results to `output/results.csv`.
 
+## Running Tests
+
+Run the unit test suite and verify code coverage:
+
+```bash
+# Run tests with coverage report
+uv run pytest --cov=src/data_pipeline --cov-report=term-missing
+```
+
+
 ## Configuration
 Edit `config.yaml` to change thresholds or add ticker overrides:
 
