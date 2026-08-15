@@ -21,3 +21,9 @@ data-pipeline = "data_pipeline:main"
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+addopts = "-v --cov=src/data_pipeline --cov-report=term-missing"
+
+

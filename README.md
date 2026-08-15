@@ -23,8 +23,8 @@ Outputs results to `output/results.csv`.
 Run the unit test suite and verify code coverage:
 
 ```bash
-# Run tests with coverage report
-uv run pytest --cov=src/data_pipeline --cov-report=term-missing
+# Run all tests with coverage report
+uv run pytest
 ```
 
 
